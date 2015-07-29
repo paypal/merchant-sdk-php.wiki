@@ -48,14 +48,11 @@ Connection Information
 
 HTTP Proxy configuration
 ------------------------
-* If you are using proxy set http.UseProxy to true and replace the following values with your proxy parameters
-  ```properties
-  http.UseProxy=false
-  http.ProxyPort=8080
-  http.ProxyHost=127.0.0.1
-  http.ProxyUserName=null
-  http.ProxyPassword=null
-  ```
+* If you are using proxy set http.Proxy to:
+
+```properties
+  http.Proxy=[username:password@]proxyIP[:port]
+```
 
 Google App Engine configuration
 -------------------------------
