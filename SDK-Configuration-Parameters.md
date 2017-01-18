@@ -73,11 +73,11 @@ REDIRECT URL
 ------------
 * SANDBOX
   ```properties
-  service.RedirectURL=https://www.sandbox.paypal.com/webscr&cmd=
+  service.RedirectURL=https://www.sandbox.paypal.com/cgi-bin/webscr?cmd=
   ```
 * PRODUCTION
   ```properties
-  service.RedirectURL=https://www.paypal.com/webscr&cmd=
+  service.RedirectURL=https://www.paypal.com/cgi-bin/webscr?cmd=
   ```
 
 DEVCENTRAL URL
